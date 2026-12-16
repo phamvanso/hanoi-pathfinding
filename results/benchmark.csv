@@ -1,0 +1,5 @@
+﻿thuật toán,số nút mở (trung bình),độ dài so với tối ưu,thời gian trung bình (ms)
+BFS,14636,1.1797,6.6
+UCS,14752,1.0,19.5
+Greedy,305,1.2563,0.8
+A*,3608,1.0,8.0
